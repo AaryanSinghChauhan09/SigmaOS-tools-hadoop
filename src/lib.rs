@@ -1,7 +1,7 @@
 #![forbid(unsafe_code)]
 #![allow(non_snake_case)]
 //! Hadoop HDFS Block Manager for SigmaOS
-#[derive(Debug, Clone, PartialEq)]
+#[derive(Debug, Clone, PartialEq, serde::Serialize, serde::Deserialize)]
 pub struct HdfsBlock {
     pub block_id: u64,
     pub data: Vec<u8>,
