@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-tools-hadoop"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "SigmaOS Tools Hadoop - HDFS distributed block manager and replicator"
 upstream = []
