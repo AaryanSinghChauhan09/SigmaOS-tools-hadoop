@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-hadoop-maintenance
-description: Maintain SigmaOS-tools-hadoop (system): SigmaOS Tools Hadoop - HDFS distributed block manager and replicator
+description: "Maintain SigmaOS-tools-hadoop (system): SigmaOS Tools Hadoop - HDFS distributed block manager and replicator"
 ---
 
 # SigmaOS-tools-hadoop Maintenance & Parity Skill
