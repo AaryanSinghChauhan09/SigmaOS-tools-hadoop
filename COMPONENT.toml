@@ -7,7 +7,7 @@ description = "SigmaOS Tools Hadoop - HDFS distributed block manager and replica
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-tools-hadoop"]
 depends_on = []
 
 [maturity]
