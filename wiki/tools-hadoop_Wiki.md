@@ -4,7 +4,7 @@ SigmaOS Tools Hadoop - HDFS distributed block manager and replicator
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-tools-hadoop`
 - **Maturity:** Implemented
 - **Language:** rust
 
