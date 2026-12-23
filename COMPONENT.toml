@@ -3,7 +3,7 @@ name = "SigmaOS-tools-hadoop"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS Tools Hadoop - HDFS distributed block manager and replicator"
+description = "HDFS distributed block manager and replicator"
 license = "GPL-3.0-or-later"
 upstream = []
 

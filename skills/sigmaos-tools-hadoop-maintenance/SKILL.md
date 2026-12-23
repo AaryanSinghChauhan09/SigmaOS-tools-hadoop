@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-tools-hadoop` code, tests, manifests,
 |-------|-------|
 | **Name** | `SigmaOS-tools-hadoop` |
 | **Kebab** | `tools-hadoop` |
-| **Description** | SigmaOS Tools Hadoop - HDFS distributed block manager and replicator |
+| **Description** | HDFS distributed block manager and replicator |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

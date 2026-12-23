@@ -1,6 +1,6 @@
 # SigmaOS-tools-hadoop Component Wiki
 
-SigmaOS Tools Hadoop - HDFS distributed block manager and replicator
+HDFS distributed block manager and replicator
 
 ## Component contract
 

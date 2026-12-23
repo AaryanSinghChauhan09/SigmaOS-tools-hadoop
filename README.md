@@ -1,6 +1,6 @@
 # SigmaOS-tools-hadoop
 
-- **Description:** SigmaOS Tools Hadoop - HDFS distributed block manager and replicator
+- **Description:** HDFS distributed block manager and replicator
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~288 non-empty LOC
 - **Tests:** `tests/` present

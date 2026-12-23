@@ -1,10 +1,10 @@
 # SigmaOS-tools-hadoop
 
-SigmaOS Tools Hadoop - HDFS distributed block manager and replicator
+HDFS distributed block manager and replicator
 
 ## Overview
 
-`SigmaOS-tools-hadoop` — SigmaOS Tools Hadoop - HDFS distributed block manager and replicator. It follows the fleet-wide
+`SigmaOS-tools-hadoop` — HDFS distributed block manager and replicator. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
